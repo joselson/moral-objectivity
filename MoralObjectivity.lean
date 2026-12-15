@@ -30,3 +30,7 @@ import MoralObjectivity.Population.MereAddition
 import MoralObjectivity.Population.Existence
 import MoralObjectivity.Population.Procreation
 import MoralObjectivity.Population.IdentityTest
+
+import MoralObjectivity.Lives.ReliefHistory
+import MoralObjectivity.Lives.ValueModels
+import MoralObjectivity.Lives.LifeBoundaries
