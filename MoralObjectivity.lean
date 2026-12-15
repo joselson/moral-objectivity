@@ -25,3 +25,8 @@ import MoralObjectivity.Aggregation.Risk
 import MoralObjectivity.Aggregation.Calibration
 import MoralObjectivity.Aggregation.Numbers
 import MoralObjectivity.Aggregation.Severity
+
+import MoralObjectivity.Population.MereAddition
+import MoralObjectivity.Population.Existence
+import MoralObjectivity.Population.Procreation
+import MoralObjectivity.Population.IdentityTest
