@@ -10,3 +10,8 @@ import MoralObjectivity.Agency.ConcernWeights
 
 import MoralObjectivity.Experience.Suffering
 import MoralObjectivity.Experience.Relief
+
+import MoralObjectivity.Normativity.Reasoning
+import MoralObjectivity.Normativity.Reciprocity
+import MoralObjectivity.Normativity.Inquiry
+import MoralObjectivity.Normativity.Determination
