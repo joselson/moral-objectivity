@@ -15,3 +15,8 @@ import MoralObjectivity.Normativity.Reasoning
 import MoralObjectivity.Normativity.Reciprocity
 import MoralObjectivity.Normativity.Inquiry
 import MoralObjectivity.Normativity.Determination
+
+import MoralObjectivity.SocialChoice.Welfare
+import MoralObjectivity.SocialChoice.Symmetry
+import MoralObjectivity.SocialChoice.Baselines
+import MoralObjectivity.SocialChoice.TwoVoters
