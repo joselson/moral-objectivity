@@ -1,3 +1,9 @@
 import MoralObjectivity.Foundations.Morality
 import MoralObjectivity.Foundations.Value
 import MoralObjectivity.Foundations.PracticalReasons
+
+import MoralObjectivity.Agency.Plans
+import MoralObjectivity.Agency.SharedEnds
+import MoralObjectivity.Agency.OtherAgents
+import MoralObjectivity.Agency.PersonalIdentity
+import MoralObjectivity.Agency.ConcernWeights
