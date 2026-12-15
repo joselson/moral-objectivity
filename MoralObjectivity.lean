@@ -7,3 +7,6 @@ import MoralObjectivity.Agency.SharedEnds
 import MoralObjectivity.Agency.OtherAgents
 import MoralObjectivity.Agency.PersonalIdentity
 import MoralObjectivity.Agency.ConcernWeights
+
+import MoralObjectivity.Experience.Suffering
+import MoralObjectivity.Experience.Relief
