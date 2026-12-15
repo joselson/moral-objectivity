@@ -20,3 +20,8 @@ import MoralObjectivity.SocialChoice.Welfare
 import MoralObjectivity.SocialChoice.Symmetry
 import MoralObjectivity.SocialChoice.Baselines
 import MoralObjectivity.SocialChoice.TwoVoters
+
+import MoralObjectivity.Aggregation.Risk
+import MoralObjectivity.Aggregation.Calibration
+import MoralObjectivity.Aggregation.Numbers
+import MoralObjectivity.Aggregation.Severity
